@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
 import { site } from '../data/site'
+import { navigate } from '../router'
 import Reveal from './Reveal'
 import {
   CloseIcon,
@@ -42,7 +43,11 @@ function Sidebar({ active = 'inicio', onNavigate }) {
     setOpen(false)
 
     const target = document.getElementById(id)
-    if (!target) return
+    if (!target) {
+      onNavigate?.(id)
+      navigate(`/#${id}`)
+      return
+    }
 
     onNavigate?.(id)
 

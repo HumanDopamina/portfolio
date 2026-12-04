@@ -77,24 +77,151 @@
         },
       ],
     },
+    /**
+     * Para añadir las capturas reales:
+     * Opción A (recomendada): guarda las imágenes en src/assets/projects/,
+     * impórtalas arriba y asígnalas en el slide.
+     *   import clinicaInicio from '../assets/projects/clinica-inicio.png'
+     *   image: clinicaInicio
+     *
+     * Opción B: coloca los archivos en public/assets/projects/ y usa la ruta.
+     *   image: '/assets/projects/clinica-inicio.png'
+     *
+     * Mientras `image` sea null, la página muestra un placeholder.
+     */
     projects: [
       {
+        slug: 'sistema-clinico-dental',
         name: 'Sistema Clínico Dental',
         kind: 'Aplicación web Full Stack',
         year: '2025',
         url: 'https://github.com/HumanDopamina/Aplicacion_web_Sistema_Clinico/tree/main',
+        demo: '',
         description:
           'Aplicación para la gestión clínica y administrativa de una clínica odontológica: autenticación, roles y permisos, pacientes, expedientes, consultas, documentos, odontogramas y agenda de citas, con interfaz en React e API REST en Django.',
         tags: ['React', 'Vite', 'Tailwind CSS', 'Django', 'DRF'],
+        caseStudy: {
+          lead: 'Plataforma full stack para centralizar la operación clínica y administrativa de una clínica odontológica.',
+          problem:
+            'La información de una clínica suele vivir repartida entre agendas, hojas de cálculo y documentos sueltos. Eso vuelve lento el acceso al expediente, complica el control de permisos y facilita que se pierda el seguimiento de cada paciente.',
+          solution:
+            'La aplicación reúne en un solo flujo la operación diaria: desde el alta de pacientes y la apertura de su expediente hasta el registro de consultas, documentos, odontogramas y citas. El frontend en React consume una API REST construida con Django, y el acceso se organiza mediante roles para que cada usuario vea únicamente lo que necesita.',
+          role: 'Full Stack Developer',
+          roleSummary:
+            'Responsable del desarrollo full stack: diseño de la interfaz, construcción de la API REST, modelo de datos y control de acceso por roles.',
+          contributions: [
+            'Diseñé y desarrollé la interfaz en React con Vite y Tailwind CSS, cubriendo autenticación, navegación y vistas de gestión.',
+            'Construí la API REST con Django y Django REST Framework para pacientes, expedientes, consultas, documentos y citas.',
+            'Implementé autenticación, roles y permisos para separar las capacidades de administradores, odontólogos y personal.',
+            'Modelé la estructura de datos para mantener la relación entre pacientes, consultas, odontogramas y documentos.',
+            'Integré la gestión de archivos y documentos dentro del expediente clínico.',
+            'Centralicé la agenda de citas y el seguimiento de cada consulta en una sola aplicación.',
+          ],
+          stack: [
+            { label: 'Frontend', items: ['React', 'Vite', 'Tailwind CSS'] },
+            { label: 'Backend', items: ['Django', 'Django REST Framework'] },
+            { label: 'Herramientas', items: ['Git', 'GitHub'] },
+          ],
+          gallery: [
+            {
+              label: 'Panel principal',
+              caption:
+                'Resumen de la actividad clínica y accesos rápidos a pacientes, consultas y agenda.',
+              image: null,
+            },
+            {
+              label: 'Gestión de pacientes',
+              caption:
+                'Búsqueda, registro y acceso al expediente de cada paciente.',
+              image: null,
+            },
+            {
+              label: 'Expediente y consultas',
+              caption:
+                'Historial clínico, documentos y odontograma en una sola vista.',
+              image: null,
+            },
+            {
+              label: 'Agenda de citas',
+              caption:
+                'Programación y seguimiento de citas por profesional y fecha.',
+              image: null,
+            },
+            {
+              label: 'Roles y permisos',
+              caption:
+                'Control de acceso diferenciado para administradores, odontólogos y personal.',
+              image: null,
+            },
+          ],
+        },
       },
       {
+        slug: 'groove-archive',
         name: 'Groove Archive',
         kind: 'E-commerce musical',
         year: '2025',
         url: 'https://github.com/HumanDopamina/Groove-Archive',
+        demo: '',
         description:
           'E-commerce con storefront en Next.js y API en Django: catálogo con búsqueda y filtros, carrito persistente, cuentas de usuario, checkout, pedidos y reserva de inventario. Integración de PostgreSQL, Redis, Celery, MinIO y Docker.',
         tags: ['Next.js', 'Django', 'PostgreSQL', 'Redis', 'Celery', 'Docker'],
+        caseStudy: {
+          lead: 'E-commerce de música con storefront en Next.js y una API en Django para catálogo, cuentas, pedidos e inventario.',
+          problem:
+            'Vender música en línea implica coordinar catálogo, disponibilidad, cuentas, carrito y pedidos al mismo tiempo. Sin una fuente única de verdad, es fácil mostrar stock desactualizado, duplicar reservas o perder el rastro de una compra.',
+          solution:
+            'Groove Archive combina un storefront en Next.js con una API en Django para gestionar catálogo, cuentas, carrito, checkout, pedidos e inventario. La arquitectura separa la experiencia de compra de la lógica de negocio y se apoya en PostgreSQL, Redis, Celery, MinIO y Docker para cubrir persistencia, tareas asíncronas, archivos y despliegue.',
+          role: 'Full Stack Developer',
+          roleSummary:
+            'Responsable del desarrollo full stack: storefront, API, integración de servicios, flujo de checkout y contenedores.',
+          contributions: [
+            'Desarrollé el storefront con Next.js: catálogo, búsqueda, filtros, páginas de producto y carrito persistente.',
+            'Construí la API con Django para productos, cuentas, pedidos y control de inventario.',
+            'Implementé un flujo de checkout con reserva de inventario para evitar sobreventa.',
+            'Integré PostgreSQL como base de datos principal y Redis para caché y tareas en segundo plano.',
+            'Usé Celery para procesar tareas asíncronas y MinIO para el almacenamiento de archivos.',
+            'Contenericé los servicios con Docker para mantener un entorno de desarrollo reproducible.',
+          ],
+          stack: [
+            { label: 'Frontend', items: ['Next.js'] },
+            { label: 'Backend', items: ['Django'] },
+            { label: 'Base de datos', items: ['PostgreSQL', 'Redis'] },
+            { label: 'Infraestructura', items: ['Celery', 'MinIO', 'Docker'] },
+          ],
+          gallery: [
+            {
+              label: 'Storefront',
+              caption:
+                'Portada del catálogo con colecciones destacadas y navegación principal.',
+              image: null,
+            },
+            {
+              label: 'Catálogo',
+              caption:
+                'Búsqueda, filtros y ordenamiento sobre el inventario de música.',
+              image: null,
+            },
+            {
+              label: 'Detalle de producto',
+              caption:
+                'Información del artículo, disponibilidad y opciones de compra.',
+              image: null,
+            },
+            {
+              label: 'Carrito y checkout',
+              caption:
+                'Carrito persistente y flujo de compra con reserva de inventario.',
+              image: null,
+            },
+            {
+              label: 'Pedidos y administración',
+              caption:
+                'Gestión de pedidos, inventario y estado de cada compra.',
+              image: null,
+            },
+          ],
+        },
       },
     ],
     contact: {

@@ -3,11 +3,12 @@ import Reveal from '../components/Reveal'
 import Section from '../components/Section'
 import SectionHead from '../components/SectionHead'
 import Tags from '../components/Tags'
-import { ArrowUpRightIcon, PlusIcon } from '../components/icons'
+import { ArrowRightIcon, PlusIcon } from '../components/icons'
 import { site } from '../data/site'
+import AppLink from '../components/AppLink'
 
 const projectCard =
-  'group grid grid-cols-1 gap-3 border-t border-line py-6 transition-[background-color,border-color,box-shadow,transform] duration-300 first:border-t-0 hover:z-[1] hover:scale-[1.018] hover:rounded-sm hover:border-transparent hover:bg-surface hover:shadow-[0_22px_48px_-28px_rgb(38_26_24_/_0.32)] min-[560px]:-mx-5 min-[560px]:grid-cols-[84px_1fr] min-[560px]:gap-[clamp(20px,3vw,40px)] min-[560px]:px-5 min-[560px]:py-[30px]'
+  'group relative grid grid-cols-1 gap-3 border-t border-line py-6 transition-[background-color,border-color,box-shadow,transform] duration-300 first:border-t-0 hover:z-[1] hover:scale-[1.018] hover:rounded-sm hover:border-transparent hover:bg-surface hover:shadow-[0_22px_48px_-28px_rgb(38_26_24_/_0.32)] min-[560px]:-mx-5 min-[560px]:grid-cols-[84px_1fr] min-[560px]:gap-[clamp(20px,3vw,40px)] min-[560px]:px-5 min-[560px]:py-[30px]'
 
 function Projects() {
   const projects = site.projects
@@ -27,9 +28,15 @@ function Projects() {
           <Reveal
             as="article"
             className={projectCard}
-            key={project.name}
+            key={project.slug}
             delay={index * 100}
           >
+            <AppLink
+              to={`/proyectos/${project.slug}`}
+              className="absolute inset-0 z-10 rounded-sm"
+              aria-label={`Ver proyecto ${project.name}`}
+            />
+
             <div className="flex flex-row items-baseline gap-3.5 min-[560px]:flex-col min-[560px]:gap-1.5 min-[560px]:pt-1">
               <span className="font-heading text-2xl font-semibold text-line transition-colors duration-300 group-hover:text-accent">
                 {String(index + 1).padStart(2, '0')}
@@ -45,19 +52,10 @@ function Projects() {
               </p>
 
               <h3 className="font-heading text-2xl font-black leading-[1.18] tracking-[-0.02em] max-[559px]:text-[1.2rem]">
-                {project.url ? (
-                  <a
-                    className="inline-flex items-start gap-[9px] transition-colors duration-200 group-hover:text-accent"
-                    href={project.url}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    <span>{project.name}</span>
-                    <ArrowUpRightIcon className="mt-1.5 text-muted transition-[transform,color] duration-200 group-hover:-translate-y-[3px] group-hover:translate-x-[3px] group-hover:text-accent" />
-                  </a>
-                ) : (
+                <span className="inline-flex items-start gap-[9px] transition-colors duration-200 group-hover:text-accent">
                   <span>{project.name}</span>
-                )}
+                  <ArrowRightIcon className="mt-1.5 text-muted transition-[transform,color] duration-200 group-hover:translate-x-[3px] group-hover:text-accent" />
+                </span>
               </h3>
 
               <p className="mt-3 max-w-[56ch] leading-[1.7] text-ink-soft">

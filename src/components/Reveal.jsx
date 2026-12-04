@@ -11,7 +11,11 @@ function Reveal({
   ...props
 }) {
   const ref = useRef(null)
-  const [inView, setInView] = useState(false)
+  const [inView, setInView] = useState(
+    () =>
+      typeof window !== 'undefined' &&
+      window.matchMedia('(prefers-reduced-motion: reduce)').matches,
+  )
   const { ready } = useIntro()
 
   useEffect(() => {
@@ -21,10 +25,7 @@ function Reveal({
     const reduceMotion = window.matchMedia(
       '(prefers-reduced-motion: reduce)',
     ).matches
-    if (reduceMotion) {
-      setInView(true)
-      return
-    }
+    if (reduceMotion) return
 
     const observer = new IntersectionObserver(
       (entries) => {
