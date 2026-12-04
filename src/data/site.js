@@ -1,4 +1,9 @@
   import profileImg from '../assets/profile.png'
+  import clinicaDashboard from '../assets/dentallclinic/dashboard.png'
+  import clinicaPacientes from '../assets/dentallclinic/patient.png'
+  import clinicaExpediente from '../assets/dentallclinic/expendiente.png'
+  import clinicaCitas from '../assets/dentallclinic/citas.png'
+  import clinicaRoles from '../assets/dentallclinic/roles.png'
 
   /**
    * Contenido centralizado del portfolio.
@@ -79,13 +84,12 @@
     },
     /**
      * Para añadir las capturas reales:
-     * Opción A (recomendada): guarda las imágenes en src/assets/projects/,
-     * impórtalas arriba y asígnalas en el slide.
-     *   import clinicaInicio from '../assets/projects/clinica-inicio.png'
-     *   image: clinicaInicio
+     * 1. Guarda las imágenes en src/assets/<proyecto>/
+     * 2. Impórtalas arriba del archivo.
+     * 3. Asígnalas en el slide correspondiente: image: nombreDelImport
      *
-     * Opción B: coloca los archivos en public/assets/projects/ y usa la ruta.
-     *   image: '/assets/projects/clinica-inicio.png'
+     * También puedes usar archivos de public/assets/<proyecto>/ y pasar
+     * la ruta: image: '/assets/<proyecto>/captura.png'
      *
      * Mientras `image` sea null, la página muestra un placeholder.
      */
@@ -127,31 +131,31 @@
               label: 'Panel principal',
               caption:
                 'Resumen de la actividad clínica y accesos rápidos a pacientes, consultas y agenda.',
-              image: null,
+              image: clinicaDashboard,
             },
             {
               label: 'Gestión de pacientes',
               caption:
                 'Búsqueda, registro y acceso al expediente de cada paciente.',
-              image: null,
+              image: clinicaPacientes,
             },
             {
               label: 'Expediente y consultas',
               caption:
                 'Historial clínico, documentos y odontograma en una sola vista.',
-              image: null,
+              image: clinicaExpediente,
             },
             {
               label: 'Agenda de citas',
               caption:
                 'Programación y seguimiento de citas por profesional y fecha.',
-              image: null,
+              image: clinicaCitas,
             },
             {
               label: 'Roles y permisos',
               caption:
                 'Control de acceso diferenciado para administradores, odontólogos y personal.',
-              image: null,
+              image: clinicaRoles,
             },
           ],
         },
