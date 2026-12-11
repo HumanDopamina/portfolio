@@ -4,6 +4,13 @@
   import clinicaExpediente from '../assets/dentallclinic/expendiente.png'
   import clinicaCitas from '../assets/dentallclinic/citas.png'
   import clinicaRoles from '../assets/dentallclinic/roles.png'
+  import teddyStorefront from '../assets/teddyrecord/storefront.png'
+  import teddyCatalogo from '../assets/teddyrecord/catalogo.png'
+  import teddyDetalle from '../assets/teddyrecord/detailproduct.png'
+  import teddyCarrito from '../assets/teddyrecord/carrito.png'
+  import teddyCheckout from '../assets/teddyrecord/checkout.png'
+  import teddyAdmin from '../assets/teddyrecord/adminpanel.png'
+  import teddyNuevoProducto from '../assets/teddyrecord/newproduct.png'
 
   /**
    * Contenido centralizado del portfolio.
@@ -161,68 +168,98 @@
         },
       },
       {
-        slug: 'groove-archive',
-        name: 'Groove Archive',
-        kind: 'E-commerce musical',
-        year: '2025',
-        url: 'https://github.com/HumanDopamina/Groove-Archive',
+        slug: 'teddy-record',
+        name: 'Teddy Record',
+        kind: 'E-commerce de música',
+        year: '2026',
+        url: 'https://github.com/HumanDopamina/Teddy-Record',
         demo: '',
         description:
-          'E-commerce con storefront en Next.js y API en Django: catálogo con búsqueda y filtros, carrito persistente, cuentas de usuario, checkout, pedidos y reserva de inventario. Integración de PostgreSQL, Redis, Celery, MinIO y Docker.',
-        tags: ['Next.js', 'Django', 'PostgreSQL', 'Redis', 'Celery', 'Docker'],
+          'Demo de e-commerce para una tienda de música (vinilos, CDs, merch y accesorios) con storefront en Next.js y panel de administración. Catálogo con filtros, búsqueda y orden, detalle de producto con galería, carrito, checkout y gestión de productos, categorías y pedidos.',
+        tags: [
+          'Next.js',
+          'TypeScript',
+          'Prisma',
+          'SQLite',
+          'Tailwind CSS',
+          'shadcn/ui',
+        ],
         caseStudy: {
-          lead: 'E-commerce de música con storefront en Next.js y una API en Django para catálogo, cuentas, pedidos e inventario.',
+          lead: 'Tienda de música con storefront público y panel de administración, construida con Next.js, Prisma y SQLite.',
           problem:
-            'Vender música en línea implica coordinar catálogo, disponibilidad, cuentas, carrito y pedidos al mismo tiempo. Sin una fuente única de verdad, es fácil mostrar stock desactualizado, duplicar reservas o perder el rastro de una compra.',
+            'Una tienda de música necesita mostrar un catálogo que cambia constantemente —vinilos, CDs, merch y accesorios— sin perder claridad entre tipos, categorías y stock. Si el catálogo y la administración viven separados, mantener la información actualizada se vuelve lento y propenso a errores.',
           solution:
-            'Groove Archive combina un storefront en Next.js con una API en Django para gestionar catálogo, cuentas, carrito, checkout, pedidos e inventario. La arquitectura separa la experiencia de compra de la lógica de negocio y se apoya en PostgreSQL, Redis, Celery, MinIO y Docker para cubrir persistencia, tareas asíncronas, archivos y despliegue.',
+            'Teddy Record reúne en una sola aplicación un storefront para explorar y comprar música y un panel de administración para gestionar el negocio. La tienda ofrece un hero con productos destacados, catálogo con filtros, búsqueda y orden, detalle de producto con galería, carrito y checkout con confirmación de pedido. El admin permite administrar productos, categorías y pedidos. La aplicación usa Next.js 16 con App Router, Prisma 7 sobre SQLite, Tailwind CSS 4 con shadcn/ui y Zod para validación.',
           role: 'Full Stack Developer',
           roleSummary:
-            'Responsable del desarrollo full stack: storefront, API, integración de servicios, flujo de checkout y contenedores.',
+            'Responsable del desarrollo full stack: storefront, panel de administración, modelo de datos con Prisma, validaciones y despliegue en Vercel.',
           contributions: [
-            'Desarrollé el storefront con Next.js: catálogo, búsqueda, filtros, páginas de producto y carrito persistente.',
-            'Construí la API con Django para productos, cuentas, pedidos y control de inventario.',
-            'Implementé un flujo de checkout con reserva de inventario para evitar sobreventa.',
-            'Integré PostgreSQL como base de datos principal y Redis para caché y tareas en segundo plano.',
-            'Usé Celery para procesar tareas asíncronas y MinIO para el almacenamiento de archivos.',
-            'Contenericé los servicios con Docker para mantener un entorno de desarrollo reproducible.',
+            'Desarrollé el storefront con Next.js: home con carrusel de productos destacados, catálogo con filtros por tipo, categoría y stock, búsqueda y orden.',
+            'Implementé el detalle de producto con galería e información específica según el tipo (vinilo, CD, merch o accesorio).',
+            'Construí el carrito en cliente, el checkout y la confirmación de pedido.',
+            'Desarrollé el panel de administración con login por contraseña, dashboard y CRUD de productos, categorías y pedidos.',
+            'Modelé la base de datos con Prisma 7 sobre SQLite para productos, categorías, pedidos y sus estados.',
+            'Validé formularios y datos con Zod, y preparé la demo para desplegarse en Vercel.',
           ],
           stack: [
-            { label: 'Frontend', items: ['Next.js'] },
-            { label: 'Backend', items: ['Django'] },
-            { label: 'Base de datos', items: ['PostgreSQL', 'Redis'] },
-            { label: 'Infraestructura', items: ['Celery', 'MinIO', 'Docker'] },
+            {
+              label: 'Frontend',
+              items: [
+                'Next.js 16',
+                'React 19',
+                'TypeScript',
+                'Tailwind CSS 4',
+                'shadcn/ui',
+              ],
+            },
+            { label: 'Backend y datos', items: ['Prisma 7', 'SQLite', 'Zod'] },
+            {
+              label: 'Herramientas',
+              items: ['pnpm', 'Git', 'GitHub', 'Vercel'],
+            },
           ],
           gallery: [
             {
-              label: 'Storefront',
+              label: 'Inicio',
               caption:
-                'Portada del catálogo con colecciones destacadas y navegación principal.',
-              image: null,
+                'Hero en carrusel con productos destacados y acceso al catálogo.',
+              image: teddyStorefront,
             },
             {
               label: 'Catálogo',
               caption:
-                'Búsqueda, filtros y ordenamiento sobre el inventario de música.',
-              image: null,
+                'Filtros por tipo, categoría y stock, búsqueda y ordenamiento.',
+              image: teddyCatalogo,
             },
             {
               label: 'Detalle de producto',
               caption:
-                'Información del artículo, disponibilidad y opciones de compra.',
-              image: null,
+                'Galería e información específica según el tipo de producto.',
+              image: teddyDetalle,
             },
             {
-              label: 'Carrito y checkout',
+              label: 'Carrito',
               caption:
-                'Carrito persistente y flujo de compra con reserva de inventario.',
-              image: null,
+                'Carrito en cliente con los productos seleccionados y sus totales.',
+              image: teddyCarrito,
             },
             {
-              label: 'Pedidos y administración',
+              label: 'Checkout',
               caption:
-                'Gestión de pedidos, inventario y estado de cada compra.',
-              image: null,
+                'Flujo de compra y confirmación de pedido.',
+              image: teddyCheckout,
+            },
+            {
+              label: 'Panel de administración',
+              caption:
+                'Dashboard con resumen y gestión de productos, categorías y pedidos.',
+              image: teddyAdmin,
+            },
+            {
+              label: 'Gestión de productos',
+              caption:
+                'Alta y edición de productos con estado, destacado, imagen principal y galería.',
+              image: teddyNuevoProducto,
             },
           ],
         },
