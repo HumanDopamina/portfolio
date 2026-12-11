@@ -173,7 +173,8 @@
         kind: 'E-commerce de música',
         year: '2026',
         url: 'https://github.com/HumanDopamina/Teddy-Record',
-        demo: '',
+        demo: 'https://teddy-record.vercel.app/',
+        demoAdmin: 'https://teddy-record.vercel.app/admin',
         description:
           'Demo de e-commerce para una tienda de música (vinilos, CDs, merch y accesorios) con storefront en Next.js y panel de administración. Catálogo con filtros, búsqueda y orden, detalle de producto con galería, carrito, checkout y gestión de productos, categorías y pedidos.',
         tags: [

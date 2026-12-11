@@ -111,6 +111,18 @@ function ProjectPage({ project, nextProject }) {
             </a>
           )}
 
+          {project.demoAdmin && (
+            <a
+              href={project.demoAdmin}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group inline-flex items-center gap-2 font-mono text-[0.8rem] font-medium text-ink transition-colors duration-200 hover:text-accent"
+            >
+              Panel de administración
+              <ArrowUpRightIcon className="transition-transform duration-200 group-hover:-translate-y-[2px] group-hover:translate-x-[2px]" />
+            </a>
+          )}
+
           <span className="font-mono text-[0.8rem] text-muted">
             Rol: {study.role}
           </span>
