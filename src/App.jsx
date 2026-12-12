@@ -16,6 +16,7 @@ import { useLocation } from './router'
 import About from './sections/About'
 import Approach from './sections/Approach'
 import Contact from './sections/Contact'
+import Demos from './sections/Demos'
 import Experience from './sections/Experience'
 import Projects from './sections/Projects'
 
@@ -184,6 +185,8 @@ function App() {
               <Experience />
 
               <Projects />
+
+              <Demos />
 
               <Contact />
             </>

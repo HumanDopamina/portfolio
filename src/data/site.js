@@ -38,7 +38,8 @@
       { id: 'enfoque', num: '02', label: 'Intereses' },
       { id: 'experiencia', num: '03', label: 'Experiencia' },
       { id: 'proyectos', num: '04', label: 'Proyectos' },
-      { id: 'contacto', num: '05', label: 'Contacto' },
+      { id: 'demos', num: '05', label: 'Demos' },
+      { id: 'contacto', num: '06', label: 'Contacto' },
     ],
     // Paleta única (definida en src/styles/themes.css)
     sectionThemes: {
@@ -47,6 +48,7 @@
       enfoque: 'palette',
       experiencia: 'palette',
       proyectos: 'palette',
+      demos: 'palette',
       contacto: 'palette',
     },
     about: {
@@ -266,8 +268,24 @@
         },
       },
     ],
+    /**
+     * Demos públicas de proyectos.
+     * Para añadir otra demo, duplica un objeto y asígnale su `image`.
+     */
+    demos: [
+      {
+        name: 'Teddy Record',
+        description:
+          'Tienda de música con storefront público y panel de administración: catálogo con filtros, detalle de producto, carrito, checkout y gestión de productos, categorías y pedidos.',
+        image: teddyStorefront,
+        url: 'https://teddy-record.vercel.app/',
+        admin: 'https://teddy-record.vercel.app/admin',
+        repo: 'https://github.com/HumanDopamina/Teddy-Record',
+        tags: ['Next.js', 'TypeScript', 'Prisma', 'SQLite'],
+      },
+    ],
     contact: {
-      eyebrow: '05 — ¿Hablamos?',
+      eyebrow: '06 — ¿Hablamos?',
       title: 'Construyamos algo juntos',
       lead: 'Estoy abierto a nuevas oportunidades, proyectos y colaboraciones en desarrollo web. Si buscas a alguien que pueda aportar en frontend, backend o en la mejora continua de un producto, escríbeme.',
       primaryCta: 'Escríbeme',
