@@ -63,7 +63,7 @@
           value: 'Ing. en Cibernética Electrónica',
         },
         { label: 'Ubicación', value: 'Nicaragua' },
-        { label: 'Idiomas', value: 'Español (nativo) · Inglés (A2)' },
+        { label: 'Idiomas', value: 'Español (nativo) · Inglés (B1)' },
       ],
       capabilitiesTitle: 'Con qué trabajo',
       capabilities: [
